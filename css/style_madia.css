@@ -1,0 +1,151 @@
+/* /* @media (max-width: 750px) {
+      .parent{
+        gap: 0;
+         grid-template-columns:1000px 1fr;
+      }
+    .side {
+    text-align: center;
+    background-color: rebeccapurple;
+    display: none;
+  }
+  .main {
+    background-color: green;
+    width: 100%;
+  }
+} 
+
+@media (max-width: 1250px) {
+  .parent {
+    grid-template-columns: 60px 1fr;
+  }
+  .side {
+    text-align: center;
+  }
+  .side .title-side {
+    flex-direction: column;
+  }
+  .title-dolar {
+    display: none;
+  }
+  .text-link {
+    display: none;
+  }
+  .nav-one span,
+  .nav-tow b {
+    display: none;
+  }
+  .nav-one li,
+  .nav-tow li {
+    padding: 0px;
+    margin-block: 40px;
+  }
+  .nav-tow li span {
+    padding: 5px;
+  }
+} */
+
+@media (max-width: 1200px) {
+  .parent {
+    grid-template-columns: 60px 1fr;
+  }
+
+  .title-dolar {
+    display: none;
+  }
+  .side-child .title-side {
+    flex-direction: column;
+  }
+  .text-link {
+    display: none;
+  }
+  .side-child {
+    width: 60px;
+    padding: 0;
+    text-align: center;
+    overflow-y: auto;
+    scrollbar-width: thin;
+  }
+  .nav-one li span,
+  .nav-tow li b {
+    display: none;
+  }
+  .nav-tow li span {
+    padding: 5px;
+  }
+  .nav-one,
+  .nav-tow {
+    line-height: 2;
+  }
+  .dashboard-widgets {
+    grid-template-areas:
+      "notifications expenses"
+      "transactions transactions"
+      "transactions transactions"
+      "bills account"
+      "overview  methods"
+      "overview  methods";
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+@media (max-width: 800px) {
+  .parent {
+    grid-template-columns: 1fr;
+  }
+  .side,
+  .side-child {
+    display: none;
+  }
+  .summary-cards {
+    grid-template-columns: 1fr;
+  }
+  .dashboard-widgets {
+    grid-template-areas:
+      "notifications"
+      "transactions"
+      "bills"
+      "overview"
+      "expenses"
+      "account"
+      "methods";
+    grid-template-columns: 1fr;
+  }
+  .table{
+    position:relative ;
+    min-height: 150vh;
+  }
+  .table-wrapper {
+    overflow-x: auto;
+    scrollbar-width: thin;
+    scrollbar-color: gray;
+    position: absolute;
+  }
+  td,
+  th {
+    min-width: 200px;
+  }
+}
+@media (max-width: 650px) {
+  .main {
+    padding: 0;
+    width: 90%;
+    margin: auto;
+  }
+  .header,
+  .header-one {
+    flex-direction: column;
+    align-items: flex-start;
+    width: 100%;
+  }
+  .header-one .side-left {
+    width: 100%;
+    justify-content: center;
+    background-color: #f0fdf4;
+  }
+  .header-tow {
+    justify-content: space-between;
+    width: 100%;
+  }
+  .iamges div {
+    display: none;
+  }
+}
